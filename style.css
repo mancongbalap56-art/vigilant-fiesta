@@ -1,0 +1,117 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+/* BACKGROUND */
+body{
+height:100vh;
+background:url("casino.jpg") center/cover no-repeat;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+}
+
+/* OVERLAY */
+.overlay{
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.75);
+backdrop-filter:blur(4px);
+}
+
+/* CONTAINER */
+.container{
+position:relative;
+width:340px;
+padding:30px;
+text-align:center;
+background:rgba(0,0,0,0.6);
+border-radius:20px;
+box-shadow:0 0 40px rgba(255,0,0,0.3);
+animation:fade 1.5s;
+}
+
+/* TITLE */
+.title{
+font-size:42px;
+font-weight:bold;
+color:#ff0000;
+letter-spacing:2px;
+margin-bottom:20px;
+text-shadow:0 0 15px red;
+animation:glow 2s infinite alternate;
+}
+
+/* SUBTITLE */
+.subtitle{
+color:#ffd700;
+font-size:20px;
+margin-bottom:20px;
+}
+
+/* BUTTON */
+.btn{
+display:block;
+width:100%;
+padding:14px;
+margin:10px 0;
+border-radius:30px;
+border:none;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+/* WARNA BUTTON */
+.orange{
+background:linear-gradient(#ffb347,#ff8c00);
+}
+
+.green{
+background:#30ff00;
+}
+
+.blue{
+background:#42d7ff;
+}
+
+/* HOVER */
+.btn:hover{
+transform:scale(1.07);
+box-shadow:0 0 15px gold;
+}
+
+/* INFO */
+.info{
+background:#111;
+color:white;
+padding:10px;
+border-radius:20px;
+margin-top:15px;
+}
+
+/* ANIMASI */
+@keyframes glow{
+from{
+text-shadow:0 0 10px red;
+}
+to{
+text-shadow:0 0 25px red;
+}
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
